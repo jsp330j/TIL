@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1797485888097,
+  "projectRoot": "c:\\Users\\gram15\\sesac_class",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "01_python": {
+      "path": "01_python",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1797485887706,
+      "keyFiles": [
+        "test.ipynb"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
