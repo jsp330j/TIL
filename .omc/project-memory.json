@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1797485888097,
+  "lastScanned": 1797863591207,
   "projectRoot": "c:\\Users\\gram15\\sesac_class",
   "techStack": {
     "languages": [],
@@ -33,7 +33,7 @@
       "path": "01_python",
       "purpose": null,
       "fileCount": 1,
-      "lastAccessed": 1797485887706,
+      "lastAccessed": 1797863590996,
       "keyFiles": [
         "test.ipynb"
       ]
