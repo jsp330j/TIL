@@ -1,0 +1,1 @@
+from my_pkg.area import circle
