@@ -26,6 +26,8 @@ def calc_ranking(students: dict) -> list[tuple[str, float]]:
     return sorted(result, key=lambda x: x[1], reverse=True)
 
 
+
+
 if __name__ == '__main__':
     test = {'수학': 80, '영어': 90}
     print('총점:', calc_total(test))
