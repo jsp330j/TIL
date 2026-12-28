@@ -1,0 +1,44 @@
+erDiagram
+    members ||--o{ loans : "대여한다"
+    copies  ||--o{ loans : "대여된다"
+    books   ||--o{ copies : "실물로 소장된다"
+    books   ||--|{ book_authors : "저자 연결"
+    authors ||--|{ book_authors : "저서 연결"
+
+    members {
+        serial       member_id  PK
+        varchar(50)  name          "NOT NULL"
+        varchar(100) email      UK "NOT NULL"
+        date         joined_on     "NOT NULL, 기본값 오늘"
+    }
+
+    books {
+        char(13)     isbn       PK "13자리 숫자만 허용(CHECK)"
+        varchar(200) title         "NOT NULL"
+        integer      published     "1450 이상 2100 이하(CHECK)"
+    }
+
+    authors {
+        serial       author_id  PK
+        varchar(100) name          "NOT NULL"
+    }
+
+    book_authors {
+        char(13)  isbn       PK, FK "books 참조"
+        integer   author_id  PK, FK "authors 참조"
+    }
+
+    copies {
+        serial      copy_id  PK
+        char(13)    isbn     FK "NOT NULL, books 참조"
+        varchar(10) shelf       "NOT NULL"
+    }
+
+    loans {
+        serial  loan_id      PK
+        integer member_id    FK "NOT NULL, members 참조"
+        integer copy_id      FK "NOT NULL, copies 참조"
+        date    loaned_on       "NOT NULL"
+        date    due_on          "NOT NULL, loaned_on 이후(CHECK)"
+        date    returned_on     "NULL 허용(반납 전), loaned_on 이상(CHECK)"
+    }
