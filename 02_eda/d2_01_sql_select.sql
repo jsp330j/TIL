@@ -1,4 +1,3 @@
--- -----------------------------------------------------------
 -- Part 0. 환경 점검
 -- -----------------------------------------------------------
 select current_user, current_database(); --접속한 계정과 DB 확인
@@ -98,3 +97,20 @@ select product_name, price
 from products
 order by price desc, product_id
 limit 5;
+
+-- Q2. 2026-01-01 이후 가입한 우수 또는 VIP 고객 수
+-- grade in ('우수', 'VIP')
+select * from customers;
+select count(*) as 고객수
+from customers
+where joined_at >= '2026-01-01' and grade in ('우수', 'VIP')
+
+-- Q3. 상품명이 200ml로 끝나는 상품 수
+select * from products;
+select count(*) as 상품수
+from products
+where product_name like '%200ml';
+
+select product_name
+from products
+where product_name like '%200ml';
